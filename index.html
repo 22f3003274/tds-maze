@@ -66,6 +66,7 @@
       border-radius: 8px;
       padding: 16px;
       margin-top: 16px;
+      margin-bottom: 20px;
     }
     .info-row {
       display: flex;
@@ -83,6 +84,19 @@
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       color: var(--accent);
       font-weight: 500;
+    }
+    .links-box {
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      font-size: 0.9rem;
+    }
+    .links-box a {
+      color: var(--accent);
+      text-decoration: none;
+      margin-right: 16px;
+    }
+    .links-box a:hover {
+      text-decoration: underline;
     }
   </style>
 </head>
@@ -103,8 +117,14 @@
       </div>
       <div class="info-row">
         <span class="info-label">Level:</span>
-        <span class="info-val">Verification Active</span>
+        <span class="info-val">Level 7 Active</span>
       </div>
+    </div>
+
+    <div class="links-box">
+      <a href="releases/v7.json">Release v7</a>
+      <a href="report.html">Report</a>
+      <a href="maze/data.json">Data API</a>
     </div>
   </div>
 </body>
