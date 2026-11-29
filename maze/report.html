@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="tds-maze" content="tds-dd3dcd6693">
+  <title>Regional Sales Revenue Report</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+      max-width: 600px;
+      width: 100%;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+    }
+    h1 {
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+    }
+    p {
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      font-size: 0.95rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 24px;
+    }
+    th, td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background-color: #0b1120;
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      letter-spacing: 0.05em;
+    }
+    td.num, th.num {
+      text-align: right;
+    }
+    td.num {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    .code {
+      font-family: ui-monospace, monospace;
+      color: var(--accent);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Regional Revenue Report</h1>
+    <p>Regional sales summary sorted by total revenue in descending order.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Region</th>
+          <th class="num">Revenue</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>East</td>
+          <td class="num">3020</td>
+        </tr>
+        <tr>
+          <td>West</td>
+          <td class="num">1712</td>
+        </tr>
+        <tr>
+          <td>South</td>
+          <td class="num">584</td>
+        </tr>
+        <tr>
+          <td>North</td>
+          <td class="num">276</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td style="font-weight:600;">Total</td>
+          <td class="num" style="font-weight:700;">5592</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <div class="footer">
+      <span>Code: <span class="code">tds-dd3dcd6693</span></span>
+      <a href="/tds-maze/">Back to Home</a>
+    </div>
+  </div>
+</body>
+</html>
